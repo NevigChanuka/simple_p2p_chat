@@ -129,7 +129,7 @@ The application uses Iroh to establish a peer-to-peer connection.
         |       QUIC Connection         |
         |<=============================>|
         |                               |
-        |       Bidirectional Stream     |
+        |       Bidirectional Stream    |
         |<=============================>|
         |                               |
         |       Chat Messages           |
