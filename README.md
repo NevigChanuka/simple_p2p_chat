@@ -1,4 +1,4 @@
-# Rust P2P Chat
+# Simple P2P Chat
 
 A simple peer-to-peer (P2P) terminal chat application built with **Rust**, **Iroh**, and **Tokio**. It allows two peers to communicate directly through an encrypted QUIC connection without requiring a centralized chat server.
 
